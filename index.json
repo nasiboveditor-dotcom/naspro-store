@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "windows": [
+    {
+      "id": "label-painter",
+      "name": "Labels",
+      "version": "1.0.0",
+      "author": "NasPro",
+      "description": "Paint AE label colors on selected layers",
+      "permissions": [
+        "scripts"
+      ],
+      "commands": [
+        {
+          "id": "open",
+          "label": "Label Painter",
+          "kind": "open",
+          "keywords": [
+            "label",
+            "color",
+            "layers"
+          ]
+        },
+        {
+          "id": "random",
+          "label": "Random labels for selected layers",
+          "kind": "run",
+          "keywords": [
+            "label",
+            "random",
+            "color"
+          ]
+        },
+        {
+          "id": "clear",
+          "label": "Clear labels on selected layers",
+          "kind": "run",
+          "keywords": [
+            "label",
+            "none",
+            "reset"
+          ]
+        },
+        {
+          "id": "pick-red",
+          "label": "Labels: paint red",
+          "kind": "open",
+          "keywords": [
+            "label",
+            "red"
+          ]
+        }
+      ],
+      "file": "windows/label-painter/label-painter-1.0.0.nasprowin",
+      "size": 5049,
+      "sha256": "dd1bd55b7650ea4ed3f48155508cc86104ce8a2969b349b1f18401bca36f6ff5",
+      "sig": "LjOfwVHIaY5uzEwH0R++2bCu1q6y4+N0bjNGd6DcCmkZsef3rBoJqT6u1LYPRZpnQhAgAqBYueeHkIHLpTFtBA==",
+      "featured": true,
+      "added": "2026-12-06",
+      "updated": "2026-12-06"
+    }
+  ],
+  "generated": "2026-12-06T17:16:13.891Z"
+}
