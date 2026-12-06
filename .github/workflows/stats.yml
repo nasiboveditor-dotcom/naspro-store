@@ -1,0 +1,23 @@
+name: Download stats
+on:
+  schedule: [{ cron: '17 */6 * * *' }]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: stats, cancel-in-progress: false }
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node scripts/stats.mjs index.json
+        env: { GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}' }
+      - name: Commit if changed
+        run: |
+          git diff --quiet index.json && exit 0
+          git config user.name "NasPro Store"
+          git config user.email "store@naspro.invalid"
+          git commit -am "Download stats"
+          git push
