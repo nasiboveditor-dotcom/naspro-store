@@ -4,11 +4,12 @@
     {
       "id": "label-painter",
       "name": "Labels",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": "NasPro",
       "description": "Paint AE label colors on selected layers",
       "category": "layers",
-      "icon": "M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42zM7.5 7.5h.01",
+      "icon": "icons/label-painter-1.2.0.png",
+      "iconSha256": "ced44f27aea897e9d5d4adc1e0d2e1404156498f6c56803dc89844f6ac8d993d",
       "permissions": [
         "scripts"
       ],
@@ -53,16 +54,16 @@
           ]
         }
       ],
-      "file": "windows/label-painter/label-painter-1.1.0.nasprowin",
-      "size": 5149,
-      "sha256": "d5a425b5c1569ba4e9980b7c561255ae4dc6bdddcfd3c63b92afc4a3029fe765",
-      "sig": "YrKSjyeTvA4TVR2ZKJJl+f1jk+YlPP9vuzEwIF3Enlvzw7nLUbVNkHxW770oLA1mB8SZl4u1IdoKWPnzYZv3BA==",
+      "file": "windows/label-painter/label-painter-1.2.0.nasprowin",
+      "size": 68093,
+      "sha256": "91f569cf693fab916f5b1492b40b7387d70b0cd897b939e21370a9a704af1cf3",
+      "sig": "ZeicGZtFKzn8JkV++G5v486J9R14d1q0lnqx6fU/y9WIbSY9RkFl/tixZ0qZJMo1O6vqH/CPFAFfdT4uLOctCg==",
       "featured": true,
       "downloads": 0,
-      "url": "https://github.com/nasiboveditor-dotcom/naspro-store/releases/download/label-painter-v1.1.0/label-painter-1.1.0.nasprowin",
+      "url": "https://github.com/nasiboveditor-dotcom/naspro-store/releases/download/label-painter-v1.2.0/label-painter-1.2.0.nasprowin",
       "added": "2026-12-06",
       "updated": "2026-12-06"
     }
   ],
-  "generated": "2026-12-06T17:44:03.298Z"
+  "generated": "2026-12-06T17:53:03.478Z"
 }
