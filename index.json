@@ -59,11 +59,12 @@
       "sha256": "91f569cf693fab916f5b1492b40b7387d70b0cd897b939e21370a9a704af1cf3",
       "sig": "ZeicGZtFKzn8JkV++G5v486J9R14d1q0lnqx6fU/y9WIbSY9RkFl/tixZ0qZJMo1O6vqH/CPFAFfdT4uLOctCg==",
       "featured": true,
-      "downloads": 0,
+      "downloads": 7,
       "url": "https://github.com/nasiboveditor-dotcom/naspro-store/releases/download/label-painter-v1.2.0/label-painter-1.2.0.nasprowin",
       "added": "2026-12-06",
       "updated": "2026-12-06"
     }
   ],
-  "generated": "2026-12-06T17:53:03.478Z"
+  "generated": "2026-12-06T17:53:03.478Z",
+  "statsAt": "2026-12-07T00:10:50.584Z"
 }
