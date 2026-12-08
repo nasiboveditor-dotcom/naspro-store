@@ -145,12 +145,12 @@
       "sha256": "2248451c5ce50c44d6da5fab237a6c90e1e018317436c875702a98a7a0897aab",
       "sig": "sDHCDr9repTaIaa3F2yQYjx2JbfBFVRcCmHYhLWRSFKQFzX+pJj+bnvPS4iSCy4kHOpkoR81+Wc/PMhB78ILDw==",
       "featured": false,
-      "downloads": 0,
+      "downloads": 1,
       "url": "https://github.com/nasiboveditor-dotcom/naspro-store/releases/download/cascade-v1.1.0/cascade-1.1.0.nasprowin",
       "added": "2026-12-08",
       "updated": "2026-12-08"
     }
   ],
   "generated": "2026-12-08T09:46:26.375Z",
-  "statsAt": "2026-12-08T09:43:31.635Z"
+  "statsAt": "2026-12-08T18:15:20.949Z"
 }
