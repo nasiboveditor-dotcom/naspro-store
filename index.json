@@ -2,6 +2,257 @@
   "version": 1,
   "windows": [
     {
+      "id": "beat-grid",
+      "name": "Beat Grid",
+      "version": "1.0.0",
+      "author": "NasPro",
+      "description": "Tap the tempo, drop beat markers into the comp, snap layers to the beat",
+      "category": "reels",
+      "icon": "icons/beat-grid-1.0.0.png",
+      "iconSha256": "94ce9842bf1bed9c3a9f76b6351c2255b4f10212a34e50039dfd072fbf373bd4",
+      "permissions": [
+        "scripts"
+      ],
+      "commands": [
+        {
+          "id": "open",
+          "label": "Beat Grid",
+          "kind": "open",
+          "keywords": [
+            "beat",
+            "bpm",
+            "music",
+            "tempo",
+            "tap"
+          ]
+        },
+        {
+          "id": "mark",
+          "label": "Add beat markers",
+          "kind": "run",
+          "keywords": [
+            "beat",
+            "bpm",
+            "markers",
+            "music"
+          ]
+        },
+        {
+          "id": "markbpm",
+          "label": "Add beat markers at a tempo",
+          "kind": "run",
+          "keywords": [
+            "beat",
+            "bpm",
+            "tempo",
+            "markers"
+          ]
+        },
+        {
+          "id": "snap",
+          "label": "Snap layers to the beat",
+          "kind": "run",
+          "keywords": [
+            "snap",
+            "beat",
+            "in point",
+            "music"
+          ]
+        },
+        {
+          "id": "next",
+          "label": "Next beat",
+          "kind": "run",
+          "keywords": [
+            "beat",
+            "playhead",
+            "next",
+            "jump"
+          ]
+        },
+        {
+          "id": "prev",
+          "label": "Previous beat",
+          "kind": "run",
+          "keywords": [
+            "beat",
+            "playhead",
+            "previous",
+            "back"
+          ]
+        },
+        {
+          "id": "clear",
+          "label": "Clear beat markers",
+          "kind": "run",
+          "keywords": [
+            "beat",
+            "markers",
+            "remove",
+            "clear"
+          ]
+        }
+      ],
+      "file": "windows/beat-grid/beat-grid-1.0.0.nasprowin",
+      "size": 51008,
+      "sha256": "780c88a07b399adbfa26cd4a8f12ac5f04155a3d6167888cbaf8e1a24c083811",
+      "sig": "ytmLkWCO/gDTsjGcqm+XtdPpnJhi0od2Y+NrYU2oUrVpu50xy+ZIocBmKykuswtowwk5ocqUUocNAObTYrjVDw==",
+      "featured": false,
+      "downloads": 0,
+      "url": "https://github.com/nasiboveditor-dotcom/naspro-store/releases/download/beat-grid-v1.0.0/beat-grid-1.0.0.nasprowin",
+      "added": "2026-12-08",
+      "updated": "2026-12-08"
+    },
+    {
+      "id": "cascade",
+      "name": "Cascade",
+      "version": "1.1.0",
+      "author": "NasPro",
+      "description": "Offset selected layers in time: down, up, from center, random, left to right",
+      "category": "animation",
+      "icon": "icons/cascade-1.1.0.png",
+      "iconSha256": "df806848973a0181a9d856c1ab8818ebd5e30bd2a9f4cfa5c402404505b74b13",
+      "permissions": [
+        "scripts"
+      ],
+      "commands": [
+        {
+          "id": "open",
+          "label": "Cascade",
+          "kind": "open",
+          "keywords": [
+            "stagger",
+            "offset",
+            "timing",
+            "layers"
+          ]
+        },
+        {
+          "id": "down",
+          "label": "Down",
+          "kind": "run",
+          "keywords": [
+            "stagger",
+            "offset",
+            "cascade",
+            "down"
+          ]
+        },
+        {
+          "id": "up",
+          "label": "Up",
+          "kind": "run",
+          "keywords": [
+            "stagger",
+            "offset",
+            "cascade",
+            "reverse"
+          ]
+        },
+        {
+          "id": "center",
+          "label": "Center",
+          "kind": "run",
+          "keywords": [
+            "stagger",
+            "center",
+            "out",
+            "cascade"
+          ]
+        },
+        {
+          "id": "random",
+          "label": "Random",
+          "kind": "run",
+          "keywords": [
+            "stagger",
+            "random",
+            "shuffle",
+            "cascade"
+          ]
+        },
+        {
+          "id": "left-right",
+          "label": "By X",
+          "kind": "run",
+          "keywords": [
+            "stagger",
+            "position",
+            "x",
+            "cascade"
+          ]
+        },
+        {
+          "id": "step",
+          "label": "Step",
+          "kind": "run",
+          "keywords": [
+            "stagger",
+            "offset",
+            "step",
+            "frames"
+          ]
+        },
+        {
+          "id": "sequence",
+          "label": "Chain",
+          "kind": "run",
+          "keywords": [
+            "chain",
+            "sequence",
+            "cascade",
+            "end",
+            "start"
+          ]
+        },
+        {
+          "id": "align",
+          "label": "Align",
+          "kind": "run",
+          "keywords": [
+            "align",
+            "cascade",
+            "in point",
+            "start",
+            "reset"
+          ]
+        },
+        {
+          "id": "playhead",
+          "label": "Playhead",
+          "kind": "run",
+          "keywords": [
+            "playhead",
+            "cti",
+            "cascade",
+            "in point",
+            "start"
+          ]
+        },
+        {
+          "id": "apply",
+          "label": "Cascade layers",
+          "kind": "open",
+          "keywords": [
+            "apply",
+            "cascade",
+            "offset",
+            "stagger",
+            "button"
+          ]
+        }
+      ],
+      "file": "windows/cascade/cascade-1.1.0.nasprowin",
+      "size": 50751,
+      "sha256": "2248451c5ce50c44d6da5fab237a6c90e1e018317436c875702a98a7a0897aab",
+      "sig": "sDHCDr9repTaIaa3F2yQYjx2JbfBFVRcCmHYhLWRSFKQFzX+pJj+bnvPS4iSCy4kHOpkoR81+Wc/PMhB78ILDw==",
+      "featured": false,
+      "downloads": 0,
+      "url": "https://github.com/nasiboveditor-dotcom/naspro-store/releases/download/cascade-v1.1.0/cascade-1.1.0.nasprowin",
+      "added": "2026-12-08",
+      "updated": "2026-12-08"
+    },
+    {
       "id": "label-painter",
       "name": "Labels",
       "version": "1.2.0",
@@ -65,6 +316,6 @@
       "updated": "2026-12-06"
     }
   ],
-  "generated": "2026-12-06T17:53:03.478Z",
-  "statsAt": "2026-12-08T01:56:13.656Z"
+  "generated": "2026-12-08T04:14:12.823Z",
+  "statsAt": "2026-12-08T09:43:31.635Z"
 }

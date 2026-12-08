@@ -1,0 +1,37 @@
+{
+  "product": "naspro5",
+  "channel": "stable",
+  "version": "5.0.1",
+  "date": "2026-12-08",
+  "notes": [
+    "NasPro 5 is out of beta",
+    "Interface is now fully in English",
+    "Console: cleaner look, smooth opening without flicker",
+    "Example windows moved to the store: Settings → Windows"
+  ],
+  "critical": false,
+  "restart": "ae",
+  "file": "plugin/naspro5-5.0.1.zip",
+  "url": "https://github.com/nasiboveditor-dotcom/naspro-store/releases/download/naspro5-v5.0.1/naspro5-5.0.1.zip",
+  "size": 503961,
+  "sha256": "bd26f428cbaaac8032eb4192acc2c844943a8a9bed4beb087e122384e31d5918",
+  "sig": "ACVyzfTQy0ETpCEjpW2ON4AnQ+XYAfcpLhcIux/q1SQwDJpIQ+B8WgTtIfCCb80mzAgyBYh6zTfLYBmryA5hBg==",
+  "installer": {
+    "version": "5.0.1",
+    "console": "2.0.1",
+    "file": "plugin/NasPro5_Setup_5.0.1.pkg",
+    "url": "https://github.com/nasiboveditor-dotcom/naspro-store/releases/download/naspro5-v5.0.1/NasPro5_Setup_5.0.1.pkg",
+    "size": 703420,
+    "sha256": "4772cd46ca7badf171022d653a6eafc970e65ec32bccf6ad74e3fb4c55ea5c58",
+    "sig": "eTC2ODnwxD0yvY/9BJp4fBDgcWtBF9KQWivpzb8T6ZFMJwC78GovXrBpUG8Sg1ayAyNFOucGwMpewYcigpzuCA=="
+  },
+  "installer_win": {
+    "version": "5.0.1",
+    "console": "2.0.1",
+    "file": "plugin/NasPro5_Setup_5.0.1.exe",
+    "url": "https://github.com/nasiboveditor-dotcom/naspro-store/releases/download/naspro5-v5.0.1/NasPro5_Setup_5.0.1.exe",
+    "size": 2814250,
+    "sha256": "97966d3399724ce40c70dd6a336e235634bd70659bf173c1d0d47d7e1d1bce97",
+    "sig": "e3wUv+OE9IL82R61UGmcd/MZHEY5I25OjvMvE8WQ/GGT0abfJ7sgRptur3/MYlL0TVnUHBiPNCluRKbmfnuXCQ=="
+  }
+}
